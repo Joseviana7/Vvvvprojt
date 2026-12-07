@@ -1,0 +1,613 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Convite Dádiva Nayara</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Você está convidado(a) para os 18 anos de Dádiva Pedro. Sexta, 11 de dezembro de 2026, às 19:30.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="Convite Dádiva Pedro">
+<meta property="og:title" content="Convite Dádiva Pedro · XVIII anos">
+<meta property="og:description" content="Uma noite para celebrar mais um ano de vida. Abra o convite e confirme a sua presença!">
+<meta property="og:url" content="https://convitedadivapedro.vercel.app/">
+<meta property="og:image" content="https://convitedadivapedro.vercel.app/og-image.jpg">
+<meta property="og:image:secure_url" content="https://convitedadivapedro.vercel.app/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Convite de aniversário de Dádiva Pedro, 18 anos">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://convitedadivapedro.vercel.app/og-image.jpg">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@500;600&family=Pinyon+Script&display=swap">
+<style>
+/* Convite digital vertical: capa com selo de cera que se abre ao meio, depois uma coluna única em vinho com flores nos cantos, contagem regressiva e três atalhos. */
+:root {
+  --vinho-900: #3a0716;
+  --vinho-800: #5a0c20;
+  --vinho-700: #741230;
+  --vinho-500: #a02444;
+  --rosa: #e8a7b5;
+  --creme: #f8ebe6;
+  --ouro: #cfa862;
+  --ouro-claro: #e9d3a0;
+  --script: "Pinyon Script", "Snell Roundhand", cursive;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html.locked, html.locked body { overflow: hidden; }
+body {
+  background: var(--vinho-800);
+  color: var(--creme);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--ouro-claro); outline-offset: 3px; }
+
+/* ---------- convite ---------- */
+.invite {
+  position: relative;
+  width: min(100%, 480px);
+  margin: 0 auto;
+  overflow: hidden;
+  background:
+    radial-gradient(110% 40% at 50% 0%, #7d1633 0%, transparent 70%),
+    radial-gradient(90% 40% at 50% 100%, #6b1129 0%, transparent 70%),
+    var(--vinho-800);
+  box-shadow: 0 0 90px rgba(0, 0, 0, .55);
+}
+.invite::before {
+  content: "";
+  position: absolute; inset: 12px;
+  border: 1px solid rgba(207, 168, 98, .55);
+  pointer-events: none; z-index: 2;
+}
+.inner {
+  position: relative; z-index: 1;
+  padding-block: 56px 240px;
+  padding-left: max(34px, env(safe-area-inset-left, 0px));
+  padding-right: max(34px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; align-items: center;
+  text-align: center;
+}
+.bq { position: absolute; width: 150px; aspect-ratio: 240 / 280; pointer-events: none; z-index: 3; }
+.bq svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.bq.tl { top: 0; left: 0; transform: rotate(180deg); }
+.bq.mr { top: 22%; right: 0; width: 100px; transform: scaleY(-1); }
+.bq.ml { top: auto; bottom: 380px; left: 0; width: 90px; transform: scaleX(-1); }
+.bq.br { bottom: 0; right: 0; width: 170px; }
+
+.mono { width: 76px; height: 76px; color: var(--ouro); }
+h1 {
+  margin: 14px 0 0;
+  font: 400 clamp(3.4rem, 17vw, 4.6rem)/.95 var(--script);
+  color: var(--creme);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, .35);
+  text-wrap: balance;
+}
+.sub { margin: 8px 0 0; font-size: 1.15rem; letter-spacing: .42em; text-transform: uppercase; color: var(--ouro); padding-left: .42em; }
+.blurb { margin: 26px 0 0; max-width: 28ch; font-size: .95rem; letter-spacing: .1em; text-transform: uppercase; color: var(--rosa); text-wrap: balance; }
+
+.orn { display: block; width: 130px; height: 14px; color: var(--ouro); margin: 28px auto 0; }
+.orn.bottom { margin-top: 10px; }
+.mes { margin: 12px 0 0; font-size: 1.35rem; letter-spacing: .24em; text-transform: uppercase; padding-left: .24em; }
+.date-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; width: 100%; margin-top: 4px; }
+.date-row .wd, .date-row .hr { font-size: 1rem; letter-spacing: .16em; text-transform: uppercase; padding-bottom: 2px; border-bottom: 1px solid rgba(207, 168, 98, .6); }
+.date-row .dia { font-size: 5.2rem; line-height: 1; font-weight: 400; color: var(--ouro-claro); font-variant-numeric: lining-nums; }
+.ano { margin: 0; font-size: 1.25rem; letter-spacing: .2em; }
+
+.script-h { margin: 26px 0 0; font: 400 2.2rem/1 var(--script); color: var(--rosa); }
+.cd { display: flex; align-items: flex-start; justify-content: center; gap: 8px; margin-top: 10px; font-variant-numeric: lining-nums tabular-nums; }
+.cd div { display: grid; justify-items: center; min-width: 3.2rem; }
+.cd b { font-weight: 500; font-size: 2.7rem; line-height: 1.05; color: var(--creme); }
+.cd i { font-style: normal; font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; color: var(--rosa); }
+.cd > span { font-size: 2.4rem; line-height: 1.1; color: var(--ouro); }
+
+.hint { display: flex; align-items: center; gap: 8px; margin: 26px 0 0; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--rosa); }
+.hint svg { width: 22px; height: 22px; color: var(--ouro-claro); }
+.acts { position: relative; display: grid; gap: 46px; width: 100%; margin-top: 24px; }
+.thread { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 0; }
+.thread path { fill: none; stroke: var(--ouro); stroke-width: 1.6; stroke-linecap: round; stroke-opacity: .9; stroke-dasharray: var(--len, 2000); }
+.opened .thread path { animation: draw 2.4s ease-in-out .9s backwards; }
+@keyframes draw { from { stroke-dashoffset: var(--len, 2000); } }
+.wire { display: block; width: calc(100% + 68px); max-width: none; height: 22px; margin-top: 22px; opacity: .9; }
+.prazo { margin: 26px 0 0; font-size: .9rem; letter-spacing: .16em; text-transform: uppercase; color: var(--rosa); text-wrap: balance; }
+.prazo b { display: inline-block; margin-top: 8px; font: 600 1.25rem/1.2 "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .1em; color: var(--ouro-claro); }
+.traje-note { margin: 12px 0 0; max-width: 27ch; font-size: .88rem; letter-spacing: .12em; text-transform: uppercase; color: var(--rosa); text-wrap: balance; }
+.traje-note b { font-weight: 600; color: var(--ouro-claro); }
+.act { position: relative; z-index: 1; display: flex; align-items: center; gap: 16px; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; justify-self: start; }
+.act:nth-child(even) { flex-direction: row-reverse; justify-self: end; text-align: right; }
+.act .ic {
+  flex: none; width: 76px; height: 76px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: radial-gradient(circle at 35% 28%, #d4506c, #a02444 70%);
+  box-shadow: 0 0 0 3px var(--vinho-800), 0 0 0 4px rgba(207, 168, 98, .7), 0 10px 22px rgba(0, 0, 0, .35);
+  transition: transform .25s;
+}
+.act:hover .ic, .act:active .ic { transform: scale(1.07); }
+.act svg { width: 36px; height: 36px; color: var(--creme); fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.act span.t { font-size: .95rem; letter-spacing: .14em; text-transform: uppercase; line-height: 1.3; color: var(--rosa); }
+
+.traje { display: flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 1.05rem; letter-spacing: .16em; text-transform: uppercase; }
+.traje svg { width: 24px; height: 24px; color: var(--ouro); fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; }
+.att { margin: 18px 0 0; font-size: .85rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ouro); }
+.fim { margin: 110px 0 0; font: 400 2.5rem/1.1 var(--script); color: var(--creme); text-wrap: balance; }
+
+/* ---------- capa ---------- */
+.cover { position: fixed; inset: 0; margin-inline: auto; width: min(100%, 480px); z-index: 50; overflow: hidden; }
+.cover[hidden] { display: none; }
+.pn { position: absolute; top: 0; bottom: 0; width: 50%; transition: transform 1.3s cubic-bezier(.7, 0, .2, 1); overflow: hidden; }
+.pn.l {
+  left: 0; z-index: 2;
+  background: radial-gradient(90% 40% at 20% 8%, #8f1c3b, transparent 70%), linear-gradient(180deg, #6c1229, #521020);
+  box-shadow: 8px 0 26px rgba(0, 0, 0, .45);
+}
+.pn.r {
+  right: 0;
+  background: radial-gradient(90% 40% at 80% 90%, #7d1633, transparent 70%), linear-gradient(180deg, #5f0f23, #430a1b);
+}
+.pn .bq { width: 100%; }
+.pn.r .bq.t { top: 0; right: 0; transform: scaleY(-1); }
+.pn.r .bq.b { bottom: 0; right: 0; }
+.cover-name { position: absolute; top: calc(8% + env(safe-area-inset-top, 0px)); left: 18px; text-align: left; }
+.cover-name strong { display: block; font: 400 2.5rem/.95 var(--script); color: var(--creme); }
+.cover-name small { display: block; margin-top: 10px; font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; color: var(--ouro); }
+.opening .pn.l { transform: translateX(-104%); }
+.opening .pn.r { transform: translateX(104%); }
+
+.seal {
+  position: absolute; left: 50%; top: 50%; width: 230px; height: 230px; margin: -115px 0 0 -115px;
+  z-index: 5; background: none; border: 0; padding: 0; cursor: pointer;
+  transition: transform .9s ease, opacity .9s ease;
+}
+.seal svg { width: 100%; height: 100%; overflow: visible; }
+.seal .disc { transform-origin: 115px 115px; animation: pulse 2.6s ease-in-out infinite; }
+.seal:hover .disc { animation-play-state: paused; transform: scale(1.06); }
+.opening .seal { transform: scale(1.7); opacity: 0; pointer-events: none; }
+@keyframes pulse { 50% { transform: scale(1.05); } }
+
+/* entrada dos elementos depois de abrir */
+.opened .rv { animation: rise .9s cubic-bezier(.2, .7, .2, 1) backwards; animation-delay: calc(.45s + var(--i, 0) * .12s); }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+
+/* ---------- janela de detalhes ---------- */
+.sheet-wrap { position: fixed; inset: 0; z-index: 80; display: flex; align-items: flex-end; justify-content: center; }
+.sheet-wrap[hidden] { display: none; }
+.backdrop { position: absolute; inset: 0; background: rgba(30, 3, 10, .7); }
+.sheet {
+  position: relative; width: min(100%, 480px); max-height: 86dvh; overflow-y: auto;
+  background: var(--creme); color: var(--vinho-800);
+  border-radius: 22px 22px 0 0;
+  padding-top: 30px;
+  padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
+  padding-left: max(26px, env(safe-area-inset-left, 0px));
+  padding-right: max(26px, env(safe-area-inset-right, 0px));
+  animation: up .35s ease;
+}
+@keyframes up { from { transform: translateY(40px); opacity: 0; } }
+.sheet h2 { margin: 0 0 6px; font: 400 2.3rem/1.1 var(--script); color: var(--vinho-500); }
+.sheet p { margin: 8px 0; }
+.sheet .big { font-size: 1.35rem; font-weight: 600; line-height: 1.25; }
+.sheet .x { position: absolute; top: 10px; right: 12px; width: 40px; height: 40px; border: 0; background: none; font-size: 1.8rem; line-height: 1; color: var(--vinho-700); cursor: pointer; }
+.sheet label { display: block; margin-top: 14px; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; }
+.sheet input, .sheet select {
+  display: block; width: 100%; margin-top: 4px; padding: 11px 12px; font: inherit; font-size: 1.05rem;
+  color: var(--vinho-900); background: #fff; border: 1px solid #c9a7ad; border-radius: 8px;
+}
+.btn {
+  display: inline-block; margin-top: 18px; padding: 13px 22px; border-radius: 999px; border: 0; cursor: pointer;
+  background: var(--vinho-700); color: var(--creme); text-decoration: none; font-weight: 600;
+  letter-spacing: .12em; text-transform: uppercase; font-size: .9rem; text-align: center;
+}
+.btn.alt { background: none; color: var(--vinho-700); border: 1px solid var(--vinho-700); margin-left: 6px; }
+.sheet ul { margin: 10px 0 0; padding-left: 20px; }
+.sheet li { margin: 6px 0; }
+.note { font-size: .9rem; opacity: .75; }
+.sheet .tel { font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 600; font-size: 1rem; letter-spacing: .04em; font-variant-numeric: lining-nums tabular-nums; }
+
+/* movimento das flores */
+.sway { transform-origin: 0 0; animation: sway 6s ease-in-out infinite alternate; }
+.sway2 { transform-origin: 0 0; animation: sway2 7s ease-in-out infinite alternate; }
+.pt { transform-origin: 0 0; animation: breathe 5s ease-in-out infinite alternate; }
+.bq svg { transform-origin: 100% 100%; animation: bqsway 6s ease-in-out infinite alternate; }
+.bq.tl svg, .bq.ml svg { animation-delay: -3s; }
+.bq.mr svg { animation-duration: 8s; }
+@keyframes sway { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+@keyframes sway2 { from { transform: rotate(-4.5deg); } to { transform: rotate(4.5deg); } }
+@keyframes breathe { from { transform: scale(.94) rotate(-3deg); } to { transform: scale(1.08) rotate(3deg); } }
+@keyframes bqsway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+#fx { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 40; }
+.mono { animation: glow 4s ease-in-out infinite alternate; }
+@keyframes glow { from { filter: drop-shadow(0 0 2px rgba(207, 168, 98, .15)); } to { filter: drop-shadow(0 0 9px rgba(233, 211, 160, .75)); } }
+.act .ic { position: relative; }
+.act .ic::before { content: ""; position: absolute; inset: -5px; border-radius: 50%; border: 1px solid rgba(233, 211, 160, .75); animation: ripple 2.8s ease-out infinite; }
+.act:nth-child(2) .ic::before { animation-delay: .9s; }
+.act:nth-child(3) .ic::before { animation-delay: 1.8s; }
+.act:nth-child(4) .ic::before { animation-delay: .45s; }
+.act:nth-child(5) .ic::before { animation-delay: 1.35s; }
+@keyframes ripple { from { transform: scale(1); opacity: .8; } to { transform: scale(1.5); opacity: 0; } }
+.hint svg { animation: tap 1.6s ease-in-out infinite; }
+@keyframes tap { 50% { transform: translateY(-4px); } }
+
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="wirePat" width="28" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 11C3 3 11 3 14 11S25 19 28 11" fill="none" stroke="#cfa862" stroke-width="1.8"/>
+      <path d="M0 11C3 19 11 19 14 11S25 3 28 11" fill="none" stroke="#cfa862" stroke-width="1.8"/>
+      <circle cx="7" cy="5" r="2.2" fill="#e9d3a0"/><circle cx="21" cy="17" r="2.2" fill="#e9d3a0"/>
+      <circle cx="7" cy="17" r="2.2" fill="#e9d3a0"/><circle cx="21" cy="5" r="2.2" fill="#e9d3a0"/>
+    </pattern>
+    <linearGradient id="gFront" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#4a0818"/><stop offset=".3" stop-color="#9c1f3f"/><stop offset=".7" stop-color="#d9607a"/><stop offset="1" stop-color="#fbd3da"/>
+    </linearGradient>
+    <linearGradient id="gBack" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#32050f"/><stop offset=".5" stop-color="#701636"/><stop offset="1" stop-color="#b9566e"/>
+    </linearGradient>
+    <radialGradient id="gWax" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#e0485f"/><stop offset=".55" stop-color="#a81b36"/><stop offset="1" stop-color="#6d0c22"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div class="cover" id="cover">
+  <div class="pn l">
+    <div class="cover-name"><strong data-k="nome2">Dádiva<br>Nayara</strong><small data-k="idade">XVIII anos</small></div>
+  </div>
+  <div class="pn r">
+    <div class="bq t" data-bq aria-hidden="true"></div>
+    <div class="bq b" data-bq aria-hidden="true"></div>
+  </div>
+  <button class="seal" id="seal" type="button" aria-label="Abrir convite">
+    <svg viewBox="0 0 230 230" aria-hidden="true">
+      <defs><path id="arc" d="M29 115 A86 86 0 1 1 201 115 A86 86 0 1 1 29 115"/></defs>
+      <text font-family="Cormorant Garamond, Georgia, serif" font-size="17" font-weight="600" letter-spacing="3.4" fill="#f3dcb0">
+        <textPath href="#arc" transform="rotate(-62 115 115)">CLIQUE PARA ABRIR</textPath>
+      </text>
+      <g class="disc">
+        <path id="blob" fill="url(#gWax)" stroke="#a81b36" stroke-width="5" stroke-linejoin="round"/>
+        <circle cx="115" cy="115" r="38" fill="none" stroke="#f6d7d9" stroke-opacity=".6" stroke-width="1.2"/>
+        <text id="sealMono" x="115" y="127" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="40" fill="#fbe9e6">DN</text>
+      </g>
+    </svg>
+  </button>
+</div>
+
+<main class="invite" id="invite">
+  <div class="bq tl" data-bq aria-hidden="true"></div>
+  <div class="bq mr" data-bq aria-hidden="true"></div>
+  <div class="bq ml" data-bq aria-hidden="true"></div>
+  <div class="bq br" data-bq aria-hidden="true"></div>
+
+  <div class="inner">
+    <svg class="mono rv" style="--i:0" viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1">
+      <path d="M40 8c-10 6-16 16-16 28M40 8c10 6 16 16 16 28M24 36c-8-2-14 4-16 10M56 36c8-2 14 4 16 10M12 52c10 8 20 14 28 20 8-6 18-12 28-20" opacity=".7"/>
+      <text id="monoTxt" x="40" y="48" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="28" fill="currentColor" stroke="none">AB</text>
+    </svg>
+    <h1 class="rv" style="--i:1" data-k="nome">Dádiva</h1>
+    <p class="sub rv" style="--i:2" data-k="idade">XVIII anos</p>
+    <p class="blurb rv" style="--i:3" data-k="frase">Uma noite para celebrar mais um ano de vida ao lado de quem faz a minha história. Venha brindar comigo!</p>
+
+    <svg class="orn rv" style="--i:4" viewBox="0 0 130 14" aria-hidden="true"><path d="M0 7h52M78 7h52" stroke="currentColor" stroke-width="1"/><path d="M65 1l6 6-6 6-6-6z" fill="currentColor"/></svg>
+    <p class="mes rv" style="--i:4" id="mes">Dezembro</p>
+    <div class="date-row rv" style="--i:5">
+      <span class="wd" id="wd" style="justify-self:end">Sáb</span>
+      <span class="dia" id="dia">12</span>
+      <span class="hr" id="hr" style="justify-self:start">20:30</span>
+    </div>
+    <p class="ano rv" style="--i:5" id="ano">2026</p>
+    <svg class="orn bottom rv" style="--i:5" viewBox="0 0 130 14" aria-hidden="true"><path d="M0 7h52M78 7h52" stroke="currentColor" stroke-width="1"/><path d="M65 1l6 6-6 6-6-6z" fill="currentColor"/></svg>
+
+    <svg class="wire rv" style="--i:5" height="22" aria-hidden="true"><rect width="100%" height="22" fill="url(#wirePat)"/></svg>
+    <p class="script-h rv" style="--i:6">Faltam:</p>
+    <div class="cd rv" style="--i:6" id="cd" role="timer" aria-label="Contagem regressiva para a festa">
+      <div><b id="cd-d">00</b><i>dias</i></div><span>:</span>
+      <div><b id="cd-h">00</b><i>horas</i></div><span>:</span>
+      <div><b id="cd-m">00</b><i>minutos</i></div><span>:</span>
+      <div><b id="cd-s">00</b><i>segundos</i></div>
+    </div>
+
+    <svg class="wire rv" style="--i:7" height="22" aria-hidden="true"><rect width="100%" height="22" fill="url(#wirePat)"/></svg>
+    <p class="hint rv" style="--i:7">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 013 0V10m0-1a1.5 1.5 0 013 0v1.5m0 0a1.5 1.5 0 013 0V15a6 6 0 01-6 6h-1.4a6 6 0 01-4.8-2.4L4 15.4a1.5 1.5 0 012.4-1.8L9 16"/></svg>
+      Clique nos ícones abaixo para interagir
+    </p>
+    <div class="acts rv" style="--i:8" id="acts">
+      <button class="act" type="button" data-open="local">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+        <span class="t">Local<br>da festa</span>
+      </button>
+      <button class="act" type="button" data-open="rsvp">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c.4-3.6 3-5.5 6.5-5.5 1.2 0 2.2.2 3.1.6"/><circle cx="17.5" cy="17" r="4"/><path d="M15.7 17l1.3 1.3 2.3-2.5"/></svg></span>
+        <span class="t">Confirmar<br>presença</span>
+      </button>
+      <button class="act" type="button" data-open="presentes">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="9" width="17" height="4" rx=".8"/><path d="M5 13v7h14v-7M12 9v11"/><path d="M12 9C10 9 7.5 8 7.5 6.2 7.5 4.8 8.7 4 9.8 4 11.3 4 12 6 12 9zm0 0c2 0 4.5-1 4.5-2.8C16.5 4.8 15.3 4 14.2 4 12.7 4 12 6 12 9z"/></svg></span>
+        <span class="t">Sugestões<br>de presentes</span>
+      </button>
+      <button class="act" type="button" data-open="traje">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5V7.4a2.2 2.2 0 10-2.2-2.2"/><path d="M12 8.5l8.2 6.1a1.1 1.1 0 01-.7 2H4.5a1.1 1.1 0 01-.7-2L12 8.5z"/></svg></span>
+        <span class="t">Traje<br>da festa</span>
+      </button>
+      <button class="act" type="button" data-open="calendario">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span>
+        <span class="t">Guardar<br>no calendário</span>
+      </button>
+      <svg class="thread" aria-hidden="true"><path id="thread" d=""/></svg>
+    </div>
+    <p class="prazo rv" style="--i:8">Confirme a sua presença<b id="prazoTxt"></b></p>
+
+    <p class="fim rv" style="--i:10">Conto com a sua presença!</p>
+    <p class="att rv" style="--i:11">Att: convidado não convida</p>
+  </div>
+</main>
+
+<div class="sheet-wrap" id="sheetWrap" hidden>
+  <div class="backdrop" id="backdrop"></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <button class="x" id="sheetClose" type="button" aria-label="Fechar">&times;</button>
+    <div id="sheetBody"></div>
+  </div>
+</div>
+
+<script>
+/* ===== EDITE AQUI: os dados da sua festa ===== */
+const CONFIG = {
+  nome: "Dádiva Pedro",
+  iniciais: "DP",
+  idade: "XVIII anos",
+  frase: "Uma noite para celebrar mais um ano de vida ao lado de quem faz a minha história. Venha brindar comigo!",
+  data: "2026-12-11T19:30:00+01:00",
+  localNome: "Salão Fadem",
+  localEndereco: "Rua do Siac, atrás do restaurante Bueno Vivo, Luanda",
+  traje: "Casual chic",
+  whatsapp: "244928025051",
+  ajuda: ["923744101", "951594605"],
+  presentes: ["Roupa", "Calçados", "Perfumes", "Acessórios", "Bonecos de pelúcia", "Kit de maquiagem", "Entre outros"],
+  presentesNota: "A tua presença é o meu maior presente.",
+  presentesIntro: "Contudo, se desejar me oferecer algo além de momentos e boas memórias, deixo algumas sugestões que poderão fazer-me feliz:",
+  prazo: "",
+  fim: "2026-12-11T23:30:00+01:00",
+  trajeNota: "Não é permitido usar roupa vermelha nem rosa."
+};
+
+/* ===== flores desenhadas por código ===== */
+let seed = 7;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+function lily(x, y, s, rot) {
+  const petal = "M0 0C-24 -12 -30 -48 -6 -82Q0 -90 6 -82C30 -48 24 -12 0 0Z";
+  const shine = "M0 -12C-9 -32 -9 -58 0 -78C9 -58 9 -32 0 -12Z";
+  const P = (r, sc, fill, extra) =>
+    `<g transform="rotate(${r}) scale(${sc})"><g class="pt" style="animation-duration:${(4 + rnd() * 3).toFixed(1)}s;animation-delay:-${(rnd() * 6).toFixed(1)}s">`
+    + `<path d="${petal}" fill="url(#${fill})"/>${extra}</g></g>`;
+  let g = "";
+  for (let i = 0; i < 3; i++) g += P(rot + 60 + i * 120, .88, "gBack", "");
+  for (let i = 0; i < 3; i++) {
+    g += P(rot + i * 120 + (i - 1) * 4, 1, "gFront",
+      `<path d="${shine}" fill="#fff" opacity=".16"/><path d="M0 -8C-1 -30 -1 -52 0 -70" stroke="#5e0b1f" stroke-opacity=".4" stroke-width="1.4" fill="none"/>`
+      + `<path d="M-9 -34C-16 -50 -14 -66 -5 -78M9 -34C16 -50 14 -66 5 -78" stroke="#fff" stroke-opacity=".18" stroke-width="1" fill="none"/>`);
+  }
+  for (let k = 0; k < 9; k++) {
+    const a = (rot + k * 40) * Math.PI / 180, d = 12 + (k % 3) * 8;
+    g += `<circle cx="${(Math.sin(a) * d).toFixed(1)}" cy="${(-Math.cos(a) * d).toFixed(1)}" r="${(1 + (k % 2) * .5).toFixed(1)}" fill="#3a0716" opacity=".75"/>`;
+  }
+  for (let k = 0; k < 6; k++) {
+    const a = (rot + k * 60 + 15) * Math.PI / 180, l = 26 + (k % 2) * 10;
+    const ex = Math.sin(a) * l, ey = -Math.cos(a) * l;
+    g += `<path d="M0 0Q${(ex * .5 + 3).toFixed(1)} ${(ey * .5).toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}" stroke="#e9d3a0" stroke-width="1.3" fill="none"/>`
+      + `<ellipse cx="${ex.toFixed(1)}" cy="${ey.toFixed(1)}" rx="3.4" ry="2" fill="#b8862e" transform="rotate(${(a * 180 / Math.PI).toFixed(0)} ${ex.toFixed(1)} ${ey.toFixed(1)})"/>`;
+  }
+  return `<g transform="translate(${x} ${y}) scale(${s})"><g class="sway" style="animation-duration:${(3.5 + rnd() * 2).toFixed(1)}s;animation-delay:-${(rnd() * 6).toFixed(1)}s">${g}</g></g>`;
+}
+function sprig(len, rot) {
+  let g = `<g transform="translate(240 280) rotate(${rot})"><g class="sway2" style="animation-duration:${(6 + rnd() * 3).toFixed(1)}s;animation-delay:-${(rnd() * 6).toFixed(1)}s">`
+    + `<path d="M0 0Q${len * .12} ${-len * .5} 0 ${-len}" fill="none" stroke="#cfa862" stroke-width="1.4"/>`;
+  for (let i = 1; i <= 7; i++) {
+    const t = i / 8, y = -len * t, x = 2 * (1 - t) * t * len * .12, side = i % 2 ? 1 : -1;
+    g += `<path d="M0 0C5 -6 14 -6 21 0C14 6 5 6 0 0Z" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${side > 0 ? -35 : -145}) scale(${(1.1 - t * .4).toFixed(2)})" fill="#cfa862" opacity=".92"/>`;
+  }
+  return g + "</g></g>";
+}
+function bouquet() {
+  const berries = [[40, 120], [48, 110], [34, 108], [150, 30], [160, 36], [148, 42]]
+    .map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4" fill="#e8a7b5"/><circle cx="${x}" cy="${y}" r="1.4" fill="#cfa862"/>`).join("");
+  return `<svg viewBox="0 0 240 280" aria-hidden="true">${sprig(210, -20)}${sprig(190, -52)}${sprig(150, -78)}${sprig(120, 8)}${berries}`
+    + lily(150, 150, 1.1, 15) + lily(78, 208, .85, 45) + lily(196, 70, .78, -15) + lily(205, 218, .66, 5) + `</svg>`;
+}
+document.querySelectorAll("[data-bq]").forEach(el => { el.innerHTML = bouquet(); });
+
+/* selo de cera com borda irregular */
+(function () {
+  const n = 30, cx = 115, cy = 115; let d = "";
+  for (let i = 0; i < n; i++) {
+    const a = i / n * Math.PI * 2, r = 50 + Math.sin(i * 2.7) * 2.6 + Math.cos(i * 5.1) * 2;
+    d += (i ? "L" : "M") + (cx + Math.cos(a) * r).toFixed(1) + " " + (cy + Math.sin(a) * r).toFixed(1);
+  }
+  document.getElementById("blob").setAttribute("d", d + "Z");
+})();
+
+/* ===== dados do convite ===== */
+const target = new Date(CONFIG.data);
+const fmt = (o) => new Intl.DateTimeFormat("pt-PT", { timeZone: "Africa/Luanda", ...o }).format(target);
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+document.querySelectorAll("[data-k]").forEach(el => {
+  const k = el.dataset.k;
+  if (k === "nome2") el.innerHTML = CONFIG.nome.split(" ").join("<br>");
+  else if (CONFIG[k]) el.textContent = CONFIG[k];
+});
+document.getElementById("sealMono").textContent = CONFIG.iniciais;
+document.getElementById("monoTxt").textContent = CONFIG.iniciais;
+document.getElementById("mes").textContent = cap(fmt({ month: "long" }));
+document.getElementById("wd").textContent = cap(fmt({ weekday: "short" }).replace(".", ""));
+document.getElementById("dia").textContent = fmt({ day: "numeric" });
+document.getElementById("hr").textContent = fmt({ hour: "2-digit", minute: "2-digit", hour12: false });
+document.getElementById("ano").textContent = fmt({ year: "numeric" });
+document.title = "Convite " + CONFIG.nome;
+document.getElementById("prazoTxt").textContent = CONFIG.prazo;
+
+/* contagem regressiva */
+const pad = (n) => String(n).padStart(2, "0");
+const cdPrev = {};
+function tick() {
+  let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+  const d = Math.floor(s / 86400); s -= d * 86400;
+  const h = Math.floor(s / 3600); s -= h * 3600;
+  const m = Math.floor(s / 60); s -= m * 60;
+  for (const [id, v] of [["d", d], ["h", h], ["m", m], ["s", s]]) {
+    const el = document.getElementById("cd-" + id), txt = pad(v);
+    if (cdPrev[id] !== txt) {
+      el.textContent = txt;
+      if (cdPrev[id] !== undefined && el.animate) el.animate([{ opacity: .2, transform: "translateY(-6px)" }, { opacity: 1, transform: "none" }], { duration: 400, easing: "ease-out" });
+      cdPrev[id] = txt;
+    }
+  }
+}
+tick(); setInterval(tick, 1000);
+
+
+/* petalas caindo e brilhos dourados */
+(function () {
+  const cv = document.getElementById("fx"), c = cv.getContext("2d");
+  let W = 0, H = 0, L = 0, CW = 0;
+  const size = () => {
+    const d = Math.min(devicePixelRatio || 1, 2);
+    W = innerWidth; H = innerHeight; cv.width = W * d; cv.height = H * d; c.setTransform(d, 0, 0, d, 0, 0);
+    CW = Math.min(W, 480); L = (W - CW) / 2;
+  };
+  size(); addEventListener("resize", size);
+  const petals = Array.from({ length: 16 }, () => ({
+    x: Math.random(), y: Math.random() * 1.2 - .2, s: 7 + Math.random() * 7, vy: .35 + Math.random() * .55,
+    vx: (Math.random() - .5) * .3, r: Math.random() * 6.28, vr: (Math.random() - .5) * .03, ph: Math.random() * 6.28, a: .45 + Math.random() * .4
+  }));
+  const sparks = Array.from({ length: 26 }, () => ({ x: Math.random(), y: Math.random(), r: 1 + Math.random() * 1.8, ph: Math.random() * 6.28, sp: .8 + Math.random() * 1.6 }));
+  let t = 0;
+  function frame() {
+    t += 1 / 60; c.clearRect(0, 0, W, H);
+    for (const k of sparks) {
+      const a = Math.max(0, Math.sin(t * k.sp + k.ph)) ** 2;
+      if (a < .02) continue;
+      const x = L + k.x * CW, y = k.y * H, r = k.r * (1 + a);
+      c.globalAlpha = a * .85; c.fillStyle = "#f3dfa8";
+      c.beginPath(); c.moveTo(x, y - r * 2.4); c.quadraticCurveTo(x, y, x + r * 2.4, y); c.quadraticCurveTo(x, y, x, y + r * 2.4); c.quadraticCurveTo(x, y, x - r * 2.4, y); c.quadraticCurveTo(x, y, x, y - r * 2.4); c.fill();
+    }
+    for (const p of petals) {
+      p.y += p.vy * .5 / H * 60 * .06 * 10 / 10; p.x += p.vx * .0008 + Math.sin(t * .7 + p.ph) * .0006; p.r += p.vr;
+      if (p.y > 1.08) { p.y = -.06; p.x = Math.random(); }
+      const x = L + p.x * CW, y = p.y * H, f = .55 + .45 * Math.cos(t * 1.4 + p.ph);
+      c.save(); c.translate(x, y); c.rotate(p.r); c.scale(1, f); c.globalAlpha = p.a;
+      const g = c.createLinearGradient(0, -p.s, 0, p.s); g.addColorStop(0, "#f2a9b8"); g.addColorStop(1, "#a42347");
+      c.fillStyle = g; c.beginPath(); c.moveTo(0, -p.s); c.bezierCurveTo(p.s * .9, -p.s * .5, p.s * .7, p.s * .6, 0, p.s); c.bezierCurveTo(-p.s * .7, p.s * .6, -p.s * .9, -p.s * .5, 0, -p.s); c.fill(); c.restore();
+    }
+    requestAnimationFrame(frame);
+  }
+  frame();
+})();
+
+/* fio que liga os três ícones */
+const actsEl = document.getElementById("acts"), threadEl = document.getElementById("thread");
+function drawThread() {
+  const b = actsEl.getBoundingClientRect();
+  if (!b.width) return;
+  const pts = [...actsEl.querySelectorAll(".ic")].map(e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2 - b.left, r.top + r.height / 2 - b.top]; });
+  let d = "M" + pts[0].map(n => n.toFixed(1)).join(" ");
+  for (let i = 1; i < pts.length; i++) {
+    const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], k = (y1 - y0) * .6;
+    d += ` C${x0.toFixed(1)} ${(y0 + k).toFixed(1)} ${x1.toFixed(1)} ${(y1 - k).toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)}`;
+  }
+  threadEl.setAttribute("d", d);
+  threadEl.style.setProperty("--len", Math.ceil(threadEl.getTotalLength()));
+}
+drawThread(); addEventListener("resize", drawThread); addEventListener("load", drawThread);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawThread);
+
+/* abrir o convite */
+const root = document.documentElement, cover = document.getElementById("cover");
+root.classList.add("locked");
+document.getElementById("seal").addEventListener("click", () => {
+  cover.classList.add("opening");
+  document.body.classList.add("opened");
+  window.scrollTo(0, 0);
+  setTimeout(() => { cover.hidden = true; root.classList.remove("locked"); }, 1400);
+});
+
+/* janelas de detalhes */
+const esc = (s) => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const dataExtenso = () => `${cap(fmt({ weekday: "long" }))}, ${fmt({ day: "numeric", month: "long", year: "numeric" })}, às ${fmt({ hour: "2-digit", minute: "2-digit", hour12: false })}`;
+const views = {
+  local: () => `
+    <h2 id="sheetTitle">Local da festa</h2>
+    <p class="big">${esc(CONFIG.localNome)}</p>
+    <p id="addr">${esc(CONFIG.localEndereco)}</p>
+    <p class="note">${esc(dataExtenso())}</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CONFIG.localNome + ", " + CONFIG.localEndereco)}">Abrir no mapa</a>
+    <button class="btn alt" id="copyAddr" type="button">Copiar endereço</button>
+    <p class="note" id="copyMsg" aria-live="polite"></p>
+    <p style="margin-top:18px"><b>Precisa de ajuda para chegar?</b><br>Ligue para um dos contactos:</p>
+    <ul>${CONFIG.ajuda.map(n => `<li><a class="tel" href="tel:+244${n}" style="color:var(--vinho-700)">${n.replace(/(\d{3})(\d{3})(\d{3})/, "$1 $2 $3")}</a></li>`).join("")}</ul>`,
+  rsvp: () => `
+    <h2 id="sheetTitle">Confirmar presença</h2>
+    <p><b>Confirme até ${esc(CONFIG.prazo)}.</b></p>
+    <p>Diga quem vai e a confirmação segue pelo WhatsApp para o anfitrião.</p>
+    <label for="gName">Seu nome</label><input id="gName" type="text" autocomplete="name" placeholder="Nome e sobrenome">
+    <p class="note">Convite pessoal: convidado não convida.</p>
+    <a class="btn" id="rsvpYes" target="_blank" rel="noopener" href="#">Confirmo presença</a>
+    <a class="btn alt" id="rsvpNo" target="_blank" rel="noopener" href="#">Não poderei ir</a>`,
+  traje: () => `
+    <h2 id="sheetTitle">Traje da festa</h2>
+    <p class="big">${esc(CONFIG.traje)}</p>
+    <p>${esc(CONFIG.trajeNota)}</p>`,
+  calendario: () => `
+    <h2 id="sheetTitle">Guardar no calendário</h2>
+    <p class="big">${esc(dataExtenso())}</p>
+    <p>${esc(CONFIG.localNome)}, ${esc(CONFIG.localEndereco)}</p>
+    <a class="btn" id="gcal" target="_blank" rel="noopener" href="#">Google Calendar</a>
+    <a class="btn alt" id="ics" href="#" download="convite.ics">Outro calendário</a>`,
+  presentes: () => `
+    <h2 id="sheetTitle">Sugestões de presentes</h2>
+    <p class="big">${esc(CONFIG.presentesNota)}</p>
+    <p>${esc(CONFIG.presentesIntro)}</p>
+    <ul>${CONFIG.presentes.map(p => `<li>${esc(p)}</li>`).join("")}</ul>`
+};
+const wrap = document.getElementById("sheetWrap"), body = document.getElementById("sheetBody");
+let lastBtn = null;
+function openSheet(key, btn) {
+  lastBtn = btn; body.innerHTML = views[key](); wrap.hidden = false;
+  document.getElementById("sheetClose").focus();
+  if (key === "rsvp") {
+    const upd = () => {
+      const nome = document.getElementById("gName").value.trim() || "Convidado(a)";
+      const link = (txt) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`;
+      document.getElementById("rsvpYes").href = link(`Olá! Aqui é ${nome}. Confirmo presença na festa de ${CONFIG.nome}.`);
+      document.getElementById("rsvpNo").href = link(`Olá! Aqui é ${nome}. Infelizmente não poderei ir à festa de ${CONFIG.nome}.`);
+    };
+    document.getElementById("gName").addEventListener("input", upd);
+        upd();
+  }
+  if (key === "calendario") {
+    const z = (d) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
+    const ini = z(target), fim = z(new Date(CONFIG.fim)), tit = "Festa de " + CONFIG.nome, loc = CONFIG.localNome + ", " + CONFIG.localEndereco;
+    document.getElementById("gcal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(tit) + "&dates=" + ini + "/" + fim + "&location=" + encodeURIComponent(loc);
+    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "BEGIN:VEVENT", "DTSTART:" + ini, "DTEND:" + fim, "SUMMARY:" + tit, "LOCATION:" + loc.replace(/,/g, "\\,"), "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    document.getElementById("ics").href = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
+  }
+  if (key === "local") {
+    document.getElementById("copyAddr").addEventListener("click", () => {
+      const msg = document.getElementById("copyMsg");
+      const sel = () => { const r = document.createRange(); r.selectNodeContents(document.getElementById("addr")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); msg.textContent = "Selecione e copie o endereço."; };
+      try { navigator.clipboard.writeText(CONFIG.localEndereco).then(() => { msg.textContent = "Endereço copiado."; }, sel); } catch (e) { sel(); }
+    });
+  }
+}
+function closeSheet() { wrap.hidden = true; body.innerHTML = ""; if (lastBtn) lastBtn.focus(); }
+document.querySelectorAll("[data-open]").forEach(b => b.addEventListener("click", () => openSheet(b.dataset.open, b)));
+document.getElementById("sheetClose").addEventListener("click", closeSheet);
+document.getElementById("backdrop").addEventListener("click", closeSheet);
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !wrap.hidden) closeSheet(); });
+</script>
+
+</body></html>
